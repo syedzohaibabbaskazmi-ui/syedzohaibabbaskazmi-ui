@@ -38,4 +38,4 @@ I am a passionate **Software Engineering Student** focused on building secure ba
 ---
 
 ### 🤝 Connect with Me
-- 💼 **LinkedIn:** [linkedin.com/in/your-profile-url](www.linkedin.com/in/syed-zohaib-abbas-89a155374) <!-- Replace with your actual link -->
+- 💼 **LinkedIn:** [www.linkedin.com/in/syed-zohaib-abbas-89a155374](www.linkedin.com/in/syed-zohaib-abbas-89a155374) <!-- Replace with your actual link -->
